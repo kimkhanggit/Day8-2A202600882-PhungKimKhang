@@ -1,17 +1,77 @@
 [
   {
-    "question": "Hình phạt cho tội tàng trữ trái phép chất ma tuý theo Điều 249 Bộ luật Hình sự?",
-    "expected_answer": "Phạt tù từ 1 đến 5 năm đối với trường hợp tàng trữ từ 1g đến dưới 5g heroin hoặc cocaine, hoặc chất ma tuý khác với khối lượng tương đương.",
-    "expected_context": "Bộ luật Hình sự 2015, Điều 249"
+    "question": "Điều 249 Bộ luật Hình sự quy định gì về tội tàng trữ trái phép chất ma túy?",
+    "expected_answer": "Điều 249 quy định người tàng trữ trái phép chất ma túy mà không nhằm mua bán, vận chuyển hoặc sản xuất có thể bị phạt tù từ 1 năm đến 5 năm ở khung cơ bản.",
+    "expected_context": "Bộ luật Hình sự 2015 - Điều 249"
   },
   {
-    "question": "Luật Phòng chống ma tuý 2021 quy định những hình thức cai nghiện nào?",
-    "expected_answer": "Cai nghiện tự nguyện tại gia đình, cai nghiện tự nguyện tại cộng đồng, cai nghiện tự nguyện tại cơ sở cai nghiện, và cai nghiện bắt buộc tại cơ sở cai nghiện.",
-    "expected_context": "Luật Phòng chống ma tuý 2021, Chương V"
+    "question": "Các hình thức cai nghiện theo Luật Phòng, chống ma túy 2021 gồm những gì?",
+    "expected_answer": "Các hình thức gồm cai nghiện tự nguyện tại gia đình, tại cộng đồng, tại cơ sở cai nghiện ma túy và cai nghiện bắt buộc tại cơ sở cai nghiện ma túy.",
+    "expected_context": "Luật Phòng, chống ma túy 2021 - Các hình thức cai nghiện"
   },
   {
-    "question": "Danh mục các chất ma tuý thuộc nhóm I theo quy định pháp luật Việt Nam gồm những chất nào?",
-    "expected_answer": "Nhóm I gồm các chất ma tuý tuyệt đối cấm sử dụng trong y học và đời sống, bao gồm heroin, cocaine, methamphetamine, MDMA (ecstasy), cannabis (cần sa), và các chất tương tự.",
-    "expected_context": "Nghị định 57/2022/NĐ-CP, Phụ lục I"
+    "question": "Nghị định 105/2021/NĐ-CP hướng dẫn nội dung nào?",
+    "expected_answer": "Nghị định hướng dẫn quản lý người sử dụng trái phép chất ma túy, xác định tình trạng nghiện, hồ sơ cai nghiện, hoạt động cơ sở cai nghiện và phối hợp cơ quan nhà nước.",
+    "expected_context": "Nghị định 105/2021/NĐ-CP - Phạm vi hướng dẫn"
+  },
+  {
+    "question": "Kết quả xác định tình trạng nghiện có vai trò gì?",
+    "expected_answer": "Kết quả xác định tình trạng nghiện là căn cứ quan trọng để áp dụng hình thức cai nghiện phù hợp.",
+    "expected_context": "Nghị định 105/2021/NĐ-CP - Xác định tình trạng nghiện"
+  },
+  {
+    "question": "Luật Phòng, chống ma túy 2021 quy định trách nhiệm của gia đình như thế nào?",
+    "expected_answer": "Gia đình có trách nhiệm phối hợp quản lý, giáo dục, hỗ trợ người nghiện ma túy và người sau cai nghiện.",
+    "expected_context": "Luật Phòng, chống ma túy 2021 - Trách nhiệm gia đình và cộng đồng"
+  },
+  {
+    "question": "Điều 256 Bộ luật Hình sự liên quan đến hành vi nào?",
+    "expected_answer": "Điều 256 quy định tội chứa chấp việc sử dụng trái phép chất ma túy, áp dụng với người chuẩn bị địa điểm hoặc tạo điều kiện cho người khác sử dụng trái phép.",
+    "expected_context": "Bộ luật Hình sự 2015 - Điều 256"
+  },
+  {
+    "question": "Điều 251 Bộ luật Hình sự xử lý hành vi gì?",
+    "expected_answer": "Điều 251 quy định tội mua bán trái phép chất ma túy, là tội nghiêm khắc vì làm phát tán chất ma túy trong xã hội.",
+    "expected_context": "Bộ luật Hình sự 2015 - Điều 251"
+  },
+  {
+    "question": "Nghị định 57/2022/NĐ-CP có vai trò gì trong kiểm soát ma túy?",
+    "expected_answer": "Nghị định 57/2022/NĐ-CP quy định danh mục chất ma túy và tiền chất, làm căn cứ kiểm soát, giám định và xử lý hành vi liên quan.",
+    "expected_context": "Nghị định 57/2022/NĐ-CP - Danh mục chất ma túy"
+  },
+  {
+    "question": "Các chất nào thường gặp trong hồ sơ ma túy và báo chí?",
+    "expected_answer": "Các chất thường gặp gồm heroin, cocaine, methamphetamine, MDMA, ketamine và cần sa.",
+    "expected_context": "Nghị định 57/2022/NĐ-CP - Nhóm chất thường gặp"
+  },
+  {
+    "question": "Vụ nghệ sĩ A cho thấy cần phân biệt những hành vi nào?",
+    "expected_answer": "Vụ nghệ sĩ A cho thấy cần phân biệt giữa sử dụng, tàng trữ và tổ chức sử dụng chất ma túy khi trả lời câu hỏi pháp luật.",
+    "expected_context": "Article 01 - Nghệ sĩ A"
+  },
+  {
+    "question": "Rapper B bị xem xét theo điều luật nào nếu chỉ cất giữ trái phép?",
+    "expected_answer": "Nếu chỉ cất giữ trái phép và không nhằm mua bán, vận chuyển hoặc sản xuất, hành vi có thể được xem xét dưới Điều 249 Bộ luật Hình sự.",
+    "expected_context": "Article 02 - Rapper B"
+  },
+  {
+    "question": "Vụ diễn viên C phân biệt hành vi sử dụng và tổ chức sử dụng như thế nào?",
+    "expected_answer": "Bài báo nêu rằng chuẩn bị địa điểm, dụng cụ, chất ma túy hoặc điều phối người tham gia có thể bị đánh giá nghiêm trọng hơn việc chỉ sử dụng.",
+    "expected_context": "Article 03 - Diễn viên C"
+  },
+  {
+    "question": "Trường hợp ca sĩ D cần trả lời thận trọng vì sao?",
+    "expected_answer": "Vì bài viết không khẳng định có mua bán hay tàng trữ, hệ thống chỉ được xác minh việc bị phát hiện sử dụng chất cấm và hậu quả nghề nghiệp.",
+    "expected_context": "Article 04 - Ca sĩ D"
+  },
+  {
+    "question": "Người mẫu E bị xử lý trong bối cảnh nào?",
+    "expected_answer": "Người mẫu E có mặt trong quán bar khi kiểm tra phát hiện nhiều người dương tính với ma túy và bị lập hồ sơ xử lý hành chính vì sử dụng trái phép.",
+    "expected_context": "Article 05 - Người mẫu E"
+  },
+  {
+    "question": "Khi context không nêu chất cụ thể, hệ thống RAG nên trả lời thế nào?",
+    "expected_answer": "Hệ thống cần trả lời thận trọng, không suy đoán và nêu rằng không thể xác minh nếu context không cung cấp thông tin rõ ràng.",
+    "expected_context": "Nghị định 57/2022/NĐ-CP - Vai trò trong RAG"
   }
 ]
